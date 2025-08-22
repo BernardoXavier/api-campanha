@@ -1,0 +1,11 @@
+[
+  {
+    "name" : "br.com.eicon.domain.Evento",
+    "allDeclaredConstructors" : true,
+    "allPublicConstructors" : true,
+    "allDeclaredMethods" : true,
+    "allPublicMethods" : true,
+    "allDeclaredFields" : true,
+    "allPublicFields" : true
+  }
+]
